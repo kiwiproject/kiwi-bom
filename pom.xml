@@ -49,7 +49,7 @@
         <curator.version>5.9.0</curator.version>
         <dropwizard.version>5.0.2</dropwizard.version>
         <dropwizard.metrics.version>4.2.40</dropwizard.metrics.version>
-        <embedded-postgres.version>2.2.2</embedded-postgres.version>
+        <embedded-postgres.version>2.2.3</embedded-postgres.version>
         <error-prone-annotations.version>2.52.0</error-prone-annotations.version>
         <eureka.version>1.10.19</eureka.version>
         <fastinfoset.version>2.1.1</fastinfoset.version>
@@ -62,8 +62,8 @@
         <httpclient.version>4.5.14</httpclient.version>
         <httpclient5.version>5.6.5</httpclient5.version>
         <httpcore.version>4.4.16</httpcore.version>
-        <httpcore5.version>5.4.4</httpcore5.version>
-        <httpcore5-h2.version>5.4.4</httpcore5-h2.version>
+        <httpcore5.version>5.5</httpcore5.version>
+        <httpcore5-h2.version>5.5</httpcore5-h2.version>
         <jackson.version>2.23.0</jackson.version>
         <jackson3.version>3.3.0</jackson3.version>
         <jakarta.annotation-api.version>2.1.1</jakarta.annotation-api.version>
@@ -104,7 +104,7 @@
         <netty.version>4.2.21.Final</netty.version>
         <okhttp.version>5.5.1</okhttp.version>
         <okio.version>3.18.2</okio.version>
-        <postgresql.version>42.7.14</postgresql.version>
+        <postgresql.version>42.7.15</postgresql.version>
         <saaj-impl.version>3.0.6</saaj-impl.version>
         <servo-core.version>0.13.2</servo-core.version>
         <snakeyaml.version>2.7</snakeyaml.version>
