@@ -104,6 +104,7 @@
         <mongodb-driver-bom.version>5.16.0</mongodb-driver-bom.version>
         <mongo-java-server.version>1.47.0</mongo-java-server.version>
         <netty.version>4.2.22.Final</netty.version>
+        <objenesis.version>3.6</objenesis.version>
         <okhttp.version>5.5.1</okhttp.version>
         <okio.version>3.18.2</okio.version>
         <postgresql.version>42.7.15</postgresql.version>
@@ -693,6 +694,12 @@
                 <version>${netty.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
+            </dependency>
+
+            <dependency>
+                <groupId>org.objenesis</groupId>
+                <artifactId>objenesis</artifactId>
+                <version>${objenesis.version}</version>
             </dependency>
 
             <dependency>
