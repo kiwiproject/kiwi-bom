@@ -32,6 +32,7 @@
         <ant.version>1.10.18</ant.version>
         <apiguardian-api.version>1.1.2</apiguardian-api.version>
         <archaius-core.version>0.7.12</archaius-core.version>
+        <asm.version>9.11.1</asm.version>
         <assertj.version>3.27.7</assertj.version>
         <byte-buddy.version>1.18.17</byte-buddy.version>
         <caffeine.version>3.3.1</caffeine.version>
@@ -166,6 +167,18 @@
                 <groupId>com.netflix.archaius</groupId>
                 <artifactId>archaius-core</artifactId>
                 <version>${archaius-core.version}</version>
+            </dependency>
+
+            <!--
+                hk2-bom also manages the ASM artifacts, at an older version. Maven uses the first
+                imported BOM that manages an artifact, so this import must stay above hk2-bom.
+            -->
+            <dependency>
+                <groupId>org.ow2.asm</groupId>
+                <artifactId>asm-bom</artifactId>
+                <version>${asm.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
             </dependency>
 
             <dependency>
