@@ -34,6 +34,7 @@
         <archaius-core.version>0.7.12</archaius-core.version>
         <asm.version>9.11.1</asm.version>
         <assertj.version>3.27.7</assertj.version>
+        <bouncycastle.version>1.87</bouncycastle.version>
         <byte-buddy.version>1.18.17</byte-buddy.version>
         <caffeine.version>3.3.1</caffeine.version>
         <checker-qual.version>4.5.0</checker-qual.version>
@@ -186,6 +187,14 @@
                 <groupId>org.assertj</groupId>
                 <artifactId>assertj-bom</artifactId>
                 <version>${assertj.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+
+            <dependency>
+                <groupId>org.bouncycastle</groupId>
+                <artifactId>bc-jdk18on-bom</artifactId>
+                <version>${bouncycastle.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
