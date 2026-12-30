@@ -9,7 +9,7 @@
     </parent>
 
     <artifactId>kiwi-bom</artifactId>
-    <version>3.3.10-SNAPSHOT</version>
+    <version>3.4.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
     <name>${project.groupId}:${project.artifactId}</name>
@@ -50,7 +50,7 @@
         <commons-validator.version>1.11.0</commons-validator.version>
         <curator.version>5.9.0</curator.version>
         <dnsjava.version>3.7.1</dnsjava.version>
-        <dropwizard.version>5.0.2</dropwizard.version>
+        <dropwizard.version>5.0.3</dropwizard.version>
         <dropwizard.metrics.version>4.2.40</dropwizard.metrics.version>
         <embedded-postgres.version>2.2.3</embedded-postgres.version>
         <error-prone-annotations.version>2.53.0</error-prone-annotations.version>
@@ -99,8 +99,8 @@
         <kotlin.version>2.5.0</kotlin.version>
         <liquibase.version>5.0.5</liquibase.version>
         <logback-access.version>2.0.16</logback-access.version>
-        <logback-classic.version>1.5.38</logback-classic.version>
-        <logback-core.version>1.5.38</logback-core.version>
+        <logback-classic.version>1.6.10</logback-classic.version>
+        <logback-core.version>1.6.10</logback-core.version>
         <logstash.version>9.0</logstash.version>
         <mongodb-driver-bom.version>5.17.0</mongodb-driver-bom.version>
         <mongo-java-server.version>1.47.0</mongo-java-server.version>
